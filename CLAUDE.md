@@ -39,9 +39,9 @@ This is the **Training Repository** — an open-source, community-driven collect
 
 This is a **documentation and tutorial repository**, not a software application. At the repository level there is:
 
-- **No build system** (no top-level package.json, Makefile, etc.)
+- **A Jekyll build:** `bundle install`, then `bundle exec jekyll build`. Gem versions are locked in `Gemfile.lock`, so commit it when you change the `Gemfile`
+- **CI on GitHub Actions:** `preview.yml` builds every pull request (`build`) and previews it on Cloudflare Pages, `pages.yml` publishes `main` to GitHub Pages
 - **No automated test suite**
-- **No CI/CD pipeline**
 - **No linter/formatter configuration**
 
 Individual sample applications (e.g., Node.js debugging, Java debugging) may contain their own `package.json` or `pom.xml`, but these are tutorial examples, not part of a repository-wide build.
@@ -70,7 +70,7 @@ Quality is managed through manual review and community feedback. `Docker/kicksta
 
 ### Jekyll Site
 
-The site uses the **Just the Docs** Jekyll theme (remote theme). Configuration in `_config.yml` excludes non-content directories from the build. Navigation is driven by YAML frontmatter (`title`, `parent`, `grand_parent`, `nav_order`) in each Markdown file.
+The site uses the **Minimal Mistakes** Jekyll theme (gem). Configuration in `_config.yml` excludes non-content directories from the build and assigns a sidebar to each section. The sidebars themselves are in `_data/navigation.yml`.
 
 ## Contribution Guidelines
 
