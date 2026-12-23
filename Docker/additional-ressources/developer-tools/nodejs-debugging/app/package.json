@@ -1,7 +1,7 @@
 {
     "main": "app.js",
     "dependencies": {
-        "express": "~4.17.3",
+        "express": "~4.22.3",
         "express-handlebars": "~5.3.1"
     }
 }
