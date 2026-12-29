@@ -9,7 +9,7 @@ Before the course begins, work through this page to make sure your system is rea
 
 > **Course Materials**
 >
-> The slides used during the course are available here: [Docker Training Presentation](https://elft3r.github.io/presentations/docker-training/)
+> The slides used during the course are available here: [Docker Training Presentation](https://presentations.new-bridge.dev/docker-training/)
 
 ## Checklist
 
