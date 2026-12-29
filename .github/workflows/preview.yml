@@ -53,7 +53,7 @@ jobs:
     permissions:
       pull-requests: write # preview comment
       deployments: write # GitHub deployment entry
-    uses: elft3r/elft3r/.github/workflows/pages-preview.yml@main
+    uses: elft3r/elft3r/.github/workflows/pages-preview.yml@c1b74470bcdeee0059b25c2b2334500536f5b7ce
     with:
       project: training
       host: training-dcx.pages.dev
