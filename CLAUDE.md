@@ -40,7 +40,7 @@ This is the **Training Repository** — an open-source, community-driven collect
 This is a **documentation and tutorial repository**, not a software application. At the repository level there is:
 
 - **A Jekyll build:** `bundle install`, then `bundle exec jekyll build`. Gem versions are locked in `Gemfile.lock`, so commit it when you change the `Gemfile`
-- **CI on GitHub Actions:** `preview.yml` builds every pull request (`build`) and previews it on Cloudflare Pages, `pages.yml` publishes `main` to GitHub Pages
+- **CI on GitHub Actions:** `preview.yml` builds every pull request (`build`) and previews it on Cloudflare Pages through the shared workflow `pages-preview.yml` in elft3r/elft3r ([training-preview.new-bridge.dev](https://training-preview.new-bridge.dev) shows the pull request deployed last), `pages.yml` publishes `main` to GitHub Pages
 - **No automated test suite**
 - **No linter/formatter configuration**
 
