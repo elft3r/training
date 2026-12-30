@@ -53,10 +53,11 @@ jobs:
     permissions:
       pull-requests: write # preview comment
       deployments: write # GitHub deployment entry
-    uses: elft3r/elft3r/.github/workflows/pages-preview.yml@main
+    uses: elft3r/elft3r/.github/workflows/pages-preview.yml@claude/delete-github-deployments
     with:
       project: training
       host: training-dcx.pages.dev
+      list-only: true
     secrets:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
